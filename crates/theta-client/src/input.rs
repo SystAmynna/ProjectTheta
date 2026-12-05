@@ -21,10 +21,28 @@ impl Plugin for InputPlugin {
 /// Touches de déplacement, modifiables à l'exécution.
 #[derive(Resource, Debug, Clone)]
 pub struct KeyBindings {
+    // Mouvements Principaux
     pub up: KeyCode,
     pub down: KeyCode,
     pub left: KeyCode,
     pub right: KeyCode,
+    // Mouvements Secondaires
+    pub dash: KeyCode,
+    pub dash_2: KeyCode,
+    pub dash_3: KeyCode,
+    // Intéractions
+    pub interact: KeyCode,
+    pub interact_2: KeyCode,
+    pub drop: KeyCode,
+    // others
+    pub inventory: KeyCode,
+    pub map: KeyCode,
+    // Métas
+    pub pause: KeyCode,
+    pub fullscreen: KeyCode,
+    pub hide_ui: KeyCode,
+    pub debug: KeyCode,
+    pub screen_shot: KeyCode
 }
 
 /// Disposition ZQSD/WASD selon la position physique des touches.
@@ -35,6 +53,19 @@ impl Default for KeyBindings {
             down: KeyCode::KeyS,
             left: KeyCode::KeyA,
             right: KeyCode::KeyD,
+            dash: KeyCode::ShiftLeft,
+            dash_2: KeyCode::Space,
+            dash_3: KeyCode::ControlLeft,
+            interact: KeyCode::KeyE,
+            interact_2: KeyCode::KeyQ,
+            drop: KeyCode::KeyF,
+            inventory: KeyCode::Tab,
+            map: KeyCode::KeyM,
+            pause: KeyCode::Escape,
+            fullscreen: KeyCode::F11,
+            hide_ui: KeyCode::F1,
+            debug: KeyCode::F3,
+            screen_shot: KeyCode::F2
         }
     }
 }
